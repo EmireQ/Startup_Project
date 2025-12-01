@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Startup Project Home</title>
+    <style>
+        * { box-sizing: border-box; }
+        body {
+            margin: 0;
+            font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+            background: radial-gradient(circle at top, #1d4ed8 0, #020617 55%);
+            color: #e5e7eb;
+            min-height: 100vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+        .card {
+            background: rgba(15,23,42,0.92);
+            border-radius: 20px;
+            box-shadow: 0 24px 60px rgba(15,23,42,0.7);
+            padding: 28px 32px;
+            width: 520px;
+            backdrop-filter: blur(18px);
+        }
+        .title {
+            font-size: 24px;
+            font-weight: 650;
+            margin-bottom: 4px;
+        }
+        .subtitle {
+            font-size: 13px;
+            color: #9ca3af;
+            margin-bottom: 20px;
+        }
+        .pill {
+            display: inline-flex;
+            align-items: center;
+            padding: 4px 10px;
+            border-radius: 999px;
+            background: rgba(37,99,235,0.15);
+            color: #bfdbfe;
+            font-size: 11px;
+            text-transform: uppercase;
+            letter-spacing: .16em;
+            margin-bottom: 12px;
+        }
+        .links {
+            margin-top: 12px;
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 10px;
+        }
+        .btn {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            padding: 10px 14px;
+            border-radius: 999px;
+            font-size: 13px;
+            font-weight: 500;
+            border: 1px solid transparent;
+            text-decoration: none;
+            cursor: pointer;
+        }
+        .btn-primary {
+            background: linear-gradient(to right, #3b82f6, #22c55e);
+            color: white;
+        }
+        .btn-primary:hover {
+            filter: brightness(1.05);
+        }
+        .btn-secondary {
+            background: transparent;
+            border-color: rgba(148,163,184,0.6);
+            color: #e5e7eb;
+        }
+        .btn-secondary:hover {
+            background: rgba(15,23,42,0.8);
+        }
+        .meta {
+            font-size: 11px;
+            color: #6b7280;
+            margin-top: 18px;
+        }
+        .meta span {
+            color: #e5e7eb;
+        }
+    </style>
+</head>
+<body>
+<div class="card">
+    <div class="pill">Startup Project</div>
+    <div class="title">Startup Dashboard Backend</div>
+    <div class="subtitle">
+        This home page connects Django Admin, API endpoints and profile viewer in one place.
+    </div>
+
+    <div class="links">
+        <a href="/admin/" class="btn btn-primary">Open Django Admin</a>
+        <a href="/api/profiles/" class="btn btn-secondary">View Raw API JSON</a>
+        <a href="/api/profiles-view/" class="btn btn-secondary">Profiles UI Page</a>
+        <a href="http://localhost:3000/" class="btn btn-secondary">React Frontend</a>
+    </div>
+
+    <div class="meta">
+        API base URL: <span>http://localhost:8000/api/</span>
+    </div>
+</div>
+</body>
+</html>
